@@ -1,0 +1,120 @@
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: antiquewhite;
+}
+main{
+    background-color: #f0f0f0;
+    padding: 20px;
+    justify-content: center;
+    margin-left: 200px;
+    margin-right: 200px;
+    margin-top: 20px;
+    display: flex;
+    flex-wrap: wrap;
+}
+header{
+    background-color: cadetblue;
+    color: rgb(7, 7, 7);
+    padding: 10px;
+    text-align: center;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    margin-right: 100px;
+    margin-left: 100px;
+    margin-top: 0px;
+    border-radius: 5px;
+    font-size: x-large;
+    
+}
+footer{
+    background-color: rgb(6, 76, 78);
+    color: rgb(7, 7, 7);
+    padding: 10px;
+    text-align: center
+}
+footer p{
+    font-size: 30px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+#Table{
+    background-color: white;
+    padding: 20px;
+    border: coral solid 3px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    justify-content: left;
+    margin-right: 20px;
+}
+table {
+    width: 100%;
+    border: 3px solid #ddd;
+       
+}
+#About{
+    background-color: white;
+    padding: 20px;
+    border: coral solid 3px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    justify-content: left;
+    margin: 5px;
+}
+#Output{
+    background-color: white;
+    padding: 20px;
+    border: coral solid 3px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    justify-content: left;
+    margin: 5px;
+    margin-left: 20px;
+}
+#Form{
+    background-color: white;
+    border: coral solid 3px;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    justify-content: left;
+    margin: 5px;
+}
+tr, td{
+    border: 1px solid #ddd;
+    padding: 8px;
+}
+tr, th{
+    border: 1px solid #ddd;
+    padding: 8px;
+    background-color: #f2f2f2;
+}
+form{
+    display: flex;
+    flex-direction: column;
+    border: 4px solid #ddd;
+    padding: 10px;
+}
+label{
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+input[type="text"], input[type="number"]{
+    padding: 8px;
+    margin-bottom: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+input[type="submit"]{
+    padding: 10px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+input[type="submit"]:hover{
+    background-color: #45a049;
+}
+#Output p{
+    font-size: 20px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    color: #000;
+}
