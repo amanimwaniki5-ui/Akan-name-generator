@@ -67,3 +67,5 @@ akan-name-generator/
 ---
 
 MIT License Copyright (c) [2026] [The Akan Name generator]
+## Design of the website
+https://excalidraw.com/#json=FkN0OYiXXS2BYhgMj_tAe,a6f0jjjIUyrVBqKFaeWjvw
